@@ -397,6 +397,9 @@ DICOM punishes assumptions. These are the assumptions it punishes most often.
   commercial). Now supports Apple Silicon.
 - [MicroDicom](https://www.microdicom.com/) - Capable Windows viewer, free for non-commercial use.
   (freeware, not open source)
+- [DICOM Explorer Preview](https://www.aelyo.com/DICOMExplorer/DICOMExplorerPreview.html) - Windows viewer
+  built into File Explorer: thumbnails, a preview pane that plays series in planes and 3D, and 70 DICOM
+  columns, plus an app for CDs, tags and de-identified copies. Offline, no network code. (commercial)
 - [dcmage](https://github.com/kiwiprojekt/dcmage-release) - **Maintainer's top pick for DICOM tag
   viewing and editing.** Workbench with a tag editor, anonymizer, and 3D viewer, available as a
   local Docker deployment or macOS app. Docker use is free for internal purposes, including
